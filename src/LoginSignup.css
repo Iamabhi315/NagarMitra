@@ -590,3 +590,33 @@
 .terms-error {
   margin: -12px 0 18px;
 }
+
+/* ROLE DROPDOWN */
+
+.form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid rgba(208,220,211,0.65);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.4);
+  color: #17221b;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.form-group select:focus {
+  border-color: #16803d;
+  box-shadow: 0 0 0 3px rgba(22,128,61,0.08);
+}
+
+.form-group select.input-error {
+  border-color: #dc4545;
+}
+
+.role-note {
+  color: #778179;
+  font-size: 11px;
+}
